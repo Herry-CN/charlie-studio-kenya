@@ -30,12 +30,8 @@ export function Home() {
             </Link>
           </div>
           <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {orderedScenarios.map((scenario, index) => (
-              <ScenarioCard
-                key={scenario.id}
-                scenario={scenario}
-                featured={index === 0}
-              />
+            {orderedScenarios.map((scenario) => (
+              <ScenarioCard key={scenario.id} scenario={scenario} />
             ))}
           </div>
         </div>

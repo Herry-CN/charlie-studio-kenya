@@ -122,7 +122,7 @@ export const scenarios: Record<string, Scenario> = {
     ],
     applicability:
       'Engineering camps, construction sites, logistics yards, remote work camps and temporary facilities.',
-    images: ['/images/site/industrial-building.jpg', '/images/site/robot-outdoor.jpg', '/images/site/hero-coordination.jpg'],
+    images: ['/images/site/hero-robot.jpg', '/images/site/industrial-building.jpg', '/images/site/hero-coordination.jpg'],
     equipment: {
       name: 'Wheeled-Legged Robot Dog Platform + Drone Coordination',
       description:
@@ -335,7 +335,7 @@ export const scenarios: Record<string, Scenario> = {
     ],
     applicability:
       'Rail tunnels, municipal pipe galleries, underground corridors, cable tunnels and utility vaults. Entry must follow site safety procedures; the robot dog is a reconnaissance and verification tool, not a replacement for certified confined-space entry where required.',
-    images: ['/images/site/p27-br.jpg', '/images/site/hero-robot.jpg', '/images/site/robot-stairs.jpg'],
+    images: ['/images/site/robot-tunnel.jpg', '/images/site/hero-robot.jpg', '/images/site/robot-stairs.jpg'],
     equipment: {
       name: 'Confined-Space Ready Robot Dog Platform',
       description:
