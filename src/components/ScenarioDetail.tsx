@@ -32,7 +32,7 @@ export function ScenarioDetail({ scenario }: { scenario: Scenario }) {
           </Link>
           <div className="mt-6 max-w-3xl">
             <span className="text-xs font-bold text-accent">{scenario.number}</span>
-            <h1 className="mt-2 text-balance text-4xl font-semibold tracking-tight text-cream md:text-5xl lg:text-6xl">
+            <h1 className="mt-2 text-balance break-words text-4xl font-semibold tracking-tight text-cream md:text-5xl lg:text-6xl">
               {scenario.title}
             </h1>
             <p className="mt-4 text-lg text-cream/80 md:text-xl">
@@ -52,7 +52,7 @@ export function ScenarioDetail({ scenario }: { scenario: Scenario }) {
               {scenario.painPoints.map((point) => (
                 <li key={point} className="flex gap-3 text-cream/80">
                   <CheckCircle2 size={18} className="mt-1 shrink-0 text-accent" aria-hidden="true" />
-                  <span>{point}</span>
+                  <span className="min-w-0 break-words">{point}</span>
                 </li>
               ))}
             </ul>
@@ -64,7 +64,7 @@ export function ScenarioDetail({ scenario }: { scenario: Scenario }) {
               {scenario.value.map((v) => (
                 <div
                   key={v}
-                  className="rounded-xl border border-border bg-panel p-4 text-sm leading-relaxed text-cream/90"
+                  className="rounded-xl border border-border bg-panel p-4 text-sm leading-relaxed text-cream/90 break-words"
                 >
                   {v}
                 </div>
@@ -94,7 +94,7 @@ export function ScenarioDetail({ scenario }: { scenario: Scenario }) {
                 {scenario.equipment.specs.map((spec) => (
                   <li key={spec} className="flex gap-3 text-sm text-cream/80">
                     <span className="mt-1 block h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
-                    {spec}
+                    <span className="min-w-0 break-words">{spec}</span>
                   </li>
                 ))}
               </ul>
