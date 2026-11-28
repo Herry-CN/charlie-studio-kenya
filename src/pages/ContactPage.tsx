@@ -1,6 +1,7 @@
+import { Mail, MapPin, Phone } from 'lucide-react'
 import { SectionHeader } from '../components/SectionHeader'
 import { ContactForm } from '../components/ContactForm'
-import { cta, contact, stats } from '../content/siteContent'
+import { cta, contact, contactInfo, stats } from '../content/siteContent'
 
 export function ContactPage() {
   return (
@@ -50,7 +51,36 @@ export function ContactPage() {
                   ))}
                 </dl>
               </div>
-              <p className="mt-8 text-sm text-muted">{contact.note}</p>
+              <div className="mt-8 rounded-2xl border border-border bg-panel p-6">
+                <h3 className="text-sm font-semibold uppercase tracking-wider text-muted">
+                  Contact Charlie Studio
+                </h3>
+                <ul className="mt-4 space-y-4 text-sm">
+                  <li>
+                    <a
+                      href={contactInfo.phoneHref}
+                      className="inline-flex items-center gap-3 font-medium text-cream hover:text-accent"
+                    >
+                      <Phone size={18} className="text-accent" aria-hidden="true" />
+                      {contactInfo.phone}
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href={contactInfo.emailHref}
+                      className="inline-flex items-center gap-3 font-medium text-cream hover:text-accent"
+                    >
+                      <Mail size={18} className="text-accent" aria-hidden="true" />
+                      {contactInfo.email}
+                    </a>
+                  </li>
+                  <li className="inline-flex items-start gap-3 font-medium text-cream">
+                    <MapPin size={18} className="mt-0.5 shrink-0 text-accent" aria-hidden="true" />
+                    {contactInfo.address}
+                  </li>
+                </ul>
+              </div>
+              <p className="mt-6 text-sm text-muted">{contact.note}</p>
             </div>
             <div className="rounded-2xl border border-border bg-panel p-6 lg:col-span-3 lg:p-10">
               <ContactForm />

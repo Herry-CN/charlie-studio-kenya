@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import { Menu, X } from 'lucide-react'
-import { brand, nav } from '../content/siteContent'
+import { Mail, MapPin, Menu, Phone, X } from 'lucide-react'
+import { brand, contactInfo, nav } from '../content/siteContent'
 
-const YEAR = new Date().getFullYear()
+const YEAR = 2026
 
 export function Layout({ children }: { children: React.ReactNode }) {
   const [open, setOpen] = useState(false)
@@ -125,12 +125,30 @@ export function Layout({ children }: { children: React.ReactNode }) {
             </div>
             <div>
               <h3 className="text-sm font-semibold uppercase tracking-wider text-muted">Contact</h3>
-              <p className="mt-4 text-sm text-muted">
-                {brand.emailPlaceholder}
-              </p>
-              <p className="mt-2 text-xs text-muted/70">
-                Contact details to be confirmed before publishing.
-              </p>
+              <ul className="mt-4 space-y-3 text-sm">
+                <li>
+                  <a
+                    href={contactInfo.phoneHref}
+                    className="inline-flex items-center gap-2 text-cream/80 hover:text-accent"
+                  >
+                    <Phone size={14} aria-hidden="true" />
+                    {contactInfo.phone}
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href={contactInfo.emailHref}
+                    className="inline-flex items-center gap-2 text-cream/80 hover:text-accent"
+                  >
+                    <Mail size={14} aria-hidden="true" />
+                    {contactInfo.email}
+                  </a>
+                </li>
+                <li className="inline-flex items-start gap-2 text-cream/80">
+                  <MapPin size={14} className="mt-0.5 shrink-0" aria-hidden="true" />
+                  {contactInfo.address}
+                </li>
+              </ul>
             </div>
           </div>
           <div className="mt-12 border-t border-border pt-6 text-xs text-muted">

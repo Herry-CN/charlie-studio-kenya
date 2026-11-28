@@ -29,7 +29,14 @@ export const brand = {
   tagline: 'Air-ground security and inspection solutions for Kenya',
   mission:
     'We help customers solve site-security, safety and inspection problems with integrated robot-dog and drone systems—not by selling hardware, but by designing the right solution for the scene.',
-  emailPlaceholder: 'Contact details to be confirmed',
+}
+
+export const contactInfo = {
+  phone: '+254 796 045045',
+  phoneHref: 'tel:+254796045045',
+  email: 'charley8studio@gmail.com',
+  emailHref: 'mailto:charley8studio@gmail.com',
+  address: 'Nyangumi Rd, Kilimani, Nairobi',
 }
 
 export const nav = {
@@ -509,7 +516,7 @@ export const contact = {
   headline: 'Start with a scenario',
   subheadline:
     'Tell us which scenario matters most to you. We will prepare a scenario-based configuration and quotation, followed by a live on-site demonstration.',
-  note: 'Contact details and WhatsApp number are not included in the provided materials and will be confirmed before the site is published.',
+  note: 'You can also call or email us directly using the details below. The inquiry form stores your message locally for this demo.',
   formLabels: {
     name: 'Name',
     organisation: 'Organisation',

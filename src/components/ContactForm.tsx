@@ -132,7 +132,7 @@ export function ContactForm() {
 
       {status === 'sent' && (
         <p className="text-sm text-accent">
-          Thank you. We have recorded your inquiry and will follow up to confirm contact details and arrange a demonstration.
+          Thank you. We have recorded your inquiry and will respond by phone or email to arrange a demonstration.
         </p>
       )}
     </form>

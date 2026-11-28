@@ -71,9 +71,18 @@ Re-order the IDs to change the cards on the homepage. Each ID must match a scena
 
 No facts, specs or numbers in the site are invented; they are taken from the attached product briefing and design brief.
 
-## Missing items / placeholders
+## Contact details
 
-- **Contact details**: phone number, email, WhatsApp, physical address and social links are **not included** because they were not in the provided materials. The site shows clearly labelled placeholders such as "Contact details to be confirmed". Update `brand.emailPlaceholder` and the `contact` object once real details are available.
+The site now shows the confirmed Charlie Studio contact details:
+
+- **Phone:** [+254 796 045045](tel:+254796045045)
+- **Email:** [charley8studio@gmail.com](mailto:charley8studio@gmail.com)
+- **Address:** Nyangumi Rd, Kilimani, Nairobi
+
+These values live in `src/content/siteContent.ts` in the `contactInfo` object.
+
+## Remaining placeholders / backend
+
 - **Form backend**: the inquiry form records the submission to `localStorage` and shows a confirmation message. Connect it to a real endpoint or form service before launch.
 - **Videos**: no videos are embedded or autoplayed. The media section uses still photos only, including stills extracted from the "Video" and "Video Materials" pages of the PDF.
 
