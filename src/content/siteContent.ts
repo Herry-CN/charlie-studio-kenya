@@ -257,7 +257,7 @@ export const scenarios: Record<string, Scenario> = {
     ],
     applicability:
       'Open-pit mines, quarries, mineral processing yards, heavy-equipment depots and remote work camps. Note: underground explosive atmospheres require dedicated explosion-proof certification that must be specified separately and is not claimed for the current platform.',
-    images: ['/images/site/robot-stairs.jpg', '/images/site/hero-robot.jpg', '/images/site/workshop.jpg'],
+    images: ['/images/site/mining-heavy.jpg', '/images/site/hero-robot.jpg', '/images/site/workshop.jpg'],
     equipment: {
       name: 'Wheeled-Legged Robot Dog Platform',
       description:
