@@ -172,7 +172,7 @@ export const scenarios: Record<string, Scenario> = {
     ],
     applicability:
       'Commercial buildings, warehouses, factories, service corridors, basements and campuses where fire and safety hazards must be caught early.',
-    images: ['/images/site/hero-thermal.jpg', '/images/site/robot-stairs.jpg', '/images/site/substation.jpg'],
+    images: ['/images/site/fire-building-safety.jpg', '/images/site/robot-stairs.jpg', '/images/site/substation.jpg'],
     equipment: {
       name: 'Sensor-Ready Robot Dog Platform',
       description:
