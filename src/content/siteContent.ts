@@ -538,6 +538,22 @@ export const videos: VideoDemo[] = [
     caption: 'Manufacturer demonstration: a wheeled-legged robot dog walking on an outdoor paved path, showing mobility and obstacle handling.',
     scenarioIds: ['factory-industrial'],
   },
+  {
+    id: 'cctv-media-coverage',
+    src: 'https://charley8studio-media.charley8studio.workers.dev/videos/cctv-media-coverage.mp4',
+    poster: '/images/site/poster-cctv-media-coverage.jpg',
+    title: 'Third-party news coverage',
+    caption: 'Third-party Chinese news compilation about robot-dog inspection. This is not Charlie Studio footage and not a Kenya deployment.',
+    scenarioIds: ['media', 'power-chemical'],
+  },
+  {
+    id: 'factory-inspection-2-masked',
+    src: 'https://charley8studio-media.charley8studio.workers.dev/videos/factory-inspection-2-masked.mp4',
+    poster: '/images/site/poster-factory-inspection-2.jpg',
+    title: 'Facility / campus inspection demo',
+    caption: 'Manufacturer capability demonstration: facility mapping, equipment checks and return-to-dock. Not a Charlie Studio Kenya deployment.',
+    scenarioIds: ['factory-industrial'],
+  },
 ]
 
 export const contact = {

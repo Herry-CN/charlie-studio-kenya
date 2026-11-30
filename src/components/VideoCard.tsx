@@ -10,7 +10,7 @@ export function VideoCard({ video }: { video: VideoDemo }) {
           playsInline
           preload="metadata"
           poster={video.poster}
-          className="max-h-[640px] w-auto object-contain md:max-h-[75vh]"
+          className="max-h-[640px] w-auto max-w-full object-contain md:max-h-[75vh]"
           aria-label={video.title}
         >
           <source src={video.src} type="video/mp4" />

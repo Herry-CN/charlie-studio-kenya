@@ -125,11 +125,13 @@ export function ScenarioDetail({ scenario }: { scenario: Scenario }) {
             <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
               <SectionHeader
                 label="Video"
-                title="Capability demonstration"
-                description="Manufacturer demonstration video. This is not a Charlie Studio Kenya deployment or case study."
+                title="Capability demonstrations"
+                description="Manufacturer demonstration videos. These are not Charlie Studio Kenya deployments or case studies."
               />
-              <div className="mt-10 max-w-3xl">
-                <VideoCard video={scenarioVideos[0]} />
+              <div className="mt-10 max-w-3xl space-y-10">
+                {scenarioVideos.map((video) => (
+                  <VideoCard key={video.id} video={video} />
+                ))}
               </div>
             </div>
           </section>
