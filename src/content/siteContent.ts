@@ -554,6 +554,22 @@ export const videos: VideoDemo[] = [
     caption: 'Manufacturer capability demonstration: facility mapping, equipment checks and return-to-dock. Not a Charlie Studio Kenya deployment.',
     scenarioIds: ['factory-industrial'],
   },
+  {
+    id: 'campus-inspection-1-masked',
+    src: 'https://charley8studio-media.charley8studio.workers.dev/videos/campus-inspection-1-masked.mp4',
+    poster: '/images/site/poster-campus-inspection-1.jpg',
+    title: 'Campus / park inspection',
+    caption: 'Manufacturer capability demonstration: campus and park security patrol at an industrial park in Hangzhou. Not a Charlie Studio Kenya deployment.',
+    scenarioIds: ['factory-industrial'],
+  },
+  {
+    id: 'power-inspection-masked',
+    src: 'https://charley8studio-media.charley8studio.workers.dev/videos/power-inspection-masked.mp4',
+    poster: '/images/site/poster-power-inspection.jpg',
+    title: 'Power / substation inspection',
+    caption: 'Manufacturer capability demonstration: substation and power-site inspection, including terrain, thermal checks and return-to-dock. Not a Charlie Studio Kenya deployment.',
+    scenarioIds: ['power-chemical'],
+  },
 ]
 
 export const contact = {
