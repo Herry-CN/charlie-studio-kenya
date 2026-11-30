@@ -24,6 +24,15 @@ export type MediaItem = {
   category: string
 }
 
+export type VideoDemo = {
+  id: string
+  src: string
+  poster: string
+  title: string
+  caption: string
+  scenarioIds: string[]
+}
+
 export const brand = {
   name: 'Charlie Studio',
   tagline: 'Air-ground security and inspection solutions for Kenya',
@@ -509,6 +518,25 @@ export const media: MediaItem[] = [
     src: '/images/site/team-laptop.jpg',
     caption: 'Engineering team reviewing robot system telemetry.',
     category: 'Studio',
+  },
+]
+
+export const videos: VideoDemo[] = [
+  {
+    id: 'stair-descent',
+    src: 'https://charley8studio-media.charley8studio.workers.dev/videos/stair-descent.mp4',
+    poster: '/images/site/poster-stair-descent.jpg',
+    title: 'Stair descent',
+    caption: 'Manufacturer demonstration: a wheeled-legged robot dog descending and navigating an indoor staircase.',
+    scenarioIds: ['fire-building-safety'],
+  },
+  {
+    id: 'obstacle-avoidance',
+    src: 'https://charley8studio-media.charley8studio.workers.dev/videos/obstacle-avoidance.mp4',
+    poster: '/images/site/poster-obstacle-avoidance.jpg',
+    title: 'Mobility / obstacle avoidance',
+    caption: 'Manufacturer demonstration: a wheeled-legged robot dog walking on an outdoor paved path, showing mobility and obstacle handling.',
+    scenarioIds: ['factory-industrial'],
   },
 ]
 

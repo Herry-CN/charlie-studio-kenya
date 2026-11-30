@@ -1,8 +1,9 @@
 import { Link } from 'react-router-dom'
 import { ArrowLeft, ArrowRight, CheckCircle2 } from 'lucide-react'
 import type { Scenario } from '../content/siteContent'
-import { homepageScenarioOrder, scenarios } from '../content/siteContent'
+import { homepageScenarioOrder, scenarios, videos } from '../content/siteContent'
 import { SectionHeader } from './SectionHeader'
+import { VideoCard } from './VideoCard'
 
 export function ScenarioDetail({ scenario }: { scenario: Scenario }) {
   const ids = homepageScenarioOrder
@@ -114,6 +115,26 @@ export function ScenarioDetail({ scenario }: { scenario: Scenario }) {
           </div>
         </div>
       </section>
+
+      {/* Capability demos */}
+      {(() => {
+        const scenarioVideos = videos.filter((v) => v.scenarioIds.includes(scenario.id))
+        if (scenarioVideos.length === 0) return null
+        return (
+          <section className="border-t border-border bg-surface">
+            <div className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
+              <SectionHeader
+                label="Video"
+                title="Capability demonstration"
+                description="Manufacturer demonstration video. This is not a Charlie Studio Kenya deployment or case study."
+              />
+              <div className="mt-10 max-w-3xl">
+                <VideoCard video={scenarioVideos[0]} />
+              </div>
+            </div>
+          </section>
+        )
+      })()}
 
       {/* Applicability */}
       <section className="mx-auto max-w-7xl px-6 py-16 lg:px-8">
