@@ -540,7 +540,7 @@ export const videos: VideoDemo[] = [
   },
   {
     id: 'cctv-media-coverage',
-    src: 'https://charley8studio-media.charley8studio.workers.dev/videos/cctv-media-coverage.mp4',
+    src: 'https://charley8studio-media.charley8studio.workers.dev/videos/cctv-media-coverage-en.mp4',
     poster: '/images/site/poster-cctv-media-coverage.jpg',
     title: 'Third-party news coverage',
     caption: 'Third-party Chinese news compilation about robot-dog inspection. This is not Charlie Studio footage and not a Kenya deployment.',
