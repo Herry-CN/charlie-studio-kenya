@@ -548,7 +548,7 @@ export const videos: VideoDemo[] = [
   },
   {
     id: 'factory-inspection-2-masked',
-    src: 'https://charley8studio-media.charley8studio.workers.dev/videos/factory-inspection-2-masked.mp4',
+    src: 'https://charley8studio-media.charley8studio.workers.dev/videos/factory-inspection-2-masked-en.mp4',
     poster: '/images/site/poster-factory-inspection-2.jpg',
     title: 'Facility / campus inspection demo',
     caption: 'Manufacturer capability demonstration: facility mapping, equipment checks and return-to-dock. Not a Charlie Studio Kenya deployment.',
@@ -556,7 +556,7 @@ export const videos: VideoDemo[] = [
   },
   {
     id: 'campus-inspection-1-masked',
-    src: 'https://charley8studio-media.charley8studio.workers.dev/videos/campus-inspection-1-masked.mp4',
+    src: 'https://charley8studio-media.charley8studio.workers.dev/videos/campus-inspection-1-masked-en.mp4',
     poster: '/images/site/poster-campus-inspection-1.jpg',
     title: 'Campus / park inspection',
     caption: 'Manufacturer capability demonstration: campus and park security patrol at an industrial park in Hangzhou. Not a Charlie Studio Kenya deployment.',
@@ -564,7 +564,7 @@ export const videos: VideoDemo[] = [
   },
   {
     id: 'power-inspection-masked',
-    src: 'https://charley8studio-media.charley8studio.workers.dev/videos/power-inspection-masked.mp4',
+    src: 'https://charley8studio-media.charley8studio.workers.dev/videos/power-inspection-masked-en.mp4',
     poster: '/images/site/poster-power-inspection.jpg',
     title: 'Power / substation inspection',
     caption: 'Manufacturer capability demonstration: substation and power-site inspection, including terrain, thermal checks and return-to-dock. Not a Charlie Studio Kenya deployment.',
